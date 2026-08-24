@@ -8,9 +8,15 @@
   },
   "users": [
     {
+      "login_name": "alanac-AVAnnotate",
+      "avatar_url": "https://avatars.githubusercontent.com/u/320573714?v=4",
+      "admin": true
+    },
+    {
       "login_name": "AbbieHartman",
       "avatar_url": "https://avatars.githubusercontent.com/u/292099970?v=4",
-      "admin": false
+      "admin": false,
+      "not_accepted": true
     }
   ],
   "project": {
@@ -36,6 +42,27 @@
       "tags": []
     },
     "created_at": "2026-08-24T23:35:31.856Z",
-    "updated_at": "2026-08-24T23:35:31.856Z"
-  }
+    "updated_at": "2026-08-24T23:35:31.856Z",
+    "generate_pages_site": false
+  },
+  "annotations": {},
+  "events": {},
+  "eventOrder": [],
+  "pages": {
+    "4c6c572a-b6bc-4117-80b5-b28d04aea2dc": {
+      "content": [],
+      "created_at": "2026-08-24T23:35:31.874Z",
+      "created_by": "alanac-AVAnnotate",
+      "title": "Suspense and LoneyVilla ",
+      "updated_at": "2026-08-24T23:35:31.874Z",
+      "updated_by": "alanac-AVAnnotate",
+      "autogenerate": {
+        "enabled": true,
+        "type": "home"
+      }
+    }
+  },
+  "pageOrder": [
+    "4c6c572a-b6bc-4117-80b5-b28d04aea2dc"
+  ]
 }
